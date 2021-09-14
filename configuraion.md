@@ -8,6 +8,8 @@ namer: "default"
 quality: 80
 public_path: "/uploads/media/"
 remove_orphans: true
+keep_original: false
+use_js: false
 ```
 
 ## Options:
@@ -53,6 +55,20 @@ Type: **bool**
 
 On update will detele the previous stored image.
 
+### `keep_original:`
+
+Type: **bool**
+
+If you want to store the original uploaded file.
+
+### `use_js:`
+
+Type: **bool**
+
+### FOR NOW KEEP IT AT FALSE.
+
+More to come...
+
 ## changing values:
 
 Create a yaml file named **image_converter.yaml** in the config/packages directory
@@ -66,6 +82,8 @@ image_converter:
   quality: 80
   public_path: "/uploads/media/"
   remove_orphans: true
+  keep_original: false
+  use_js: false
 ```
 
 Or use `onadrog:dump:config` command

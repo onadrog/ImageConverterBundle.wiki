@@ -58,7 +58,12 @@ class Foo
      */
     private $fileAlt;
 
-    #[Onadrog\ImageUploadProperties(name: 'fileName', slug: 'fileSlug', alt: 'fileAlt', dimension: 'fileDimension')]
+    /**
+     * @ORM\Column(type="json")
+     */
+    private $mimeTypes = [];
+
+    #[Onadrog\ImageUploadProperties(name: 'fileName', slug: 'fileSlug', alt: 'fileAlt', dimension: 'fileDimension', mimeTypes: 'mimeTypes')]
     private $file;
 }
 ```
@@ -121,7 +126,12 @@ class Media
      */
     private $alt;
 
-    #[Onadrog\ImageUploadProperties(name: 'name', slug: 'slug', dimension: 'dimension', alt: 'alt')]
+    /**
+     * @ORM\Column(type="json")
+     */
+    private $mimeTypes = [];
+
+    #[Onadrog\ImageUploadProperties(name: 'name', slug: 'slug', dimension: 'dimension', alt: 'alt', mimeTypes: 'mimeTypes')]
     private $file;
 }
 
@@ -200,6 +210,7 @@ This is where the magic happen this attribute require 4 properties:
 
 **dimension**: the dimension of the image (used in the twig extension for the `<img>` `width` and `height` attr)
 
+**mimeTypes**: The file mimeType used to retrieve the convert file and if the configuration varaible is set to **true** retrieve also the original file, to put it inj a `<picture>` tag.
 ## Note:
 
-Consoles commands are also available see [command wiki](https://github.com/onadrog/ImageConverterBundle/wiki/commands)
+Consoles commands are also available to generate a new Entity class see [command wiki](https://github.com/onadrog/ImageConverterBundle/wiki/commands)

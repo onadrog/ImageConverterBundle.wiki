@@ -1,13 +1,9 @@
- # F.A.Q
+# F.A.Q
 
 **Why is my image not converted to the WebP format ?**
 
- This buindle use the Gd extension to convert images. Make sure you have installed the php extension. run `php -m | grep gd` to verify.
- In the future I've plan to use Js to convert images in case the gd extension does not exists on the server.
-
-**I want to keep the original file for older browsers compatibility**
-
-This will be an option the next release I hope but for now (v1.0) the bundle will just convert the image. Related to [CanIUse](https://caniuse.com/?search=webp) it should be ok for 92% of the cases.
+This buindle use the Gd extension to convert images. Make sure you have installed the php extension. run `php -m | grep gd` to verify.
+In the future I've plan to use Js to convert images in case the gd extension does not exists on the server.
 
 **I want to contribute what are the requirements**
 
