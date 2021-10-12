@@ -14,6 +14,13 @@ Will display the configuration for the bundle.
 
 Will create a yaml configuration file.
 
+
+### `onadrog:check:reqs`:
+Check if all the requirements are met.
+
+PHP must be equal or gretter to 8.
+
+Gd is not neccessary see [configuration](https://github.com/onadrog/ImageConverterBundle/wiki/configuration) for more details.
 ### `onadrog:make:entity`:
 
 Will autogenerate a Doctrine class and repository. (e.g. [default template](https://github.com/onadrog/ImageConverterBundle/wiki/usage#simple_entity))

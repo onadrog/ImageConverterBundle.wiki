@@ -2,8 +2,8 @@
 
 **Why is my image not converted to the WebP format ?**
 
-This buindle use the Gd extension to convert images. Make sure you have installed the php extension. run `php -m | grep gd` to verify.
-In the future I've plan to use Js to convert images in case the gd extension does not exists on the server.
+This buindle use the Gd extension to convert images. Make sure you have installed the php extension. run `onadrog:check:reqs` to verify.
+If the gd extension is not available it will automatically fallback to the JS script but make sure to have PHP 8 or gretter and use a modern browser.
 
 **I want to contribute what are the requirements**
 

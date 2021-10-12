@@ -65,9 +65,7 @@ If you want to store the original uploaded file.
 
 Type: **bool**
 
-### FOR NOW KEEP IT AT FALSE.
-
-More to come...
+The bundle will automacally set it to true if the gd extension is not enabled. But yyou can choose to force the JS script to convert images. (The browser must support canvas webp conversion).
 
 ## changing values:
 

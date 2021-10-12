@@ -16,11 +16,13 @@
 
 ```bash
 composer require onadrog/imageconverterbundle
+php bin/console asset:install
 ```
 
 <a name="simple_entity"></a>
 
 ## Mapping Attribute to an existing entity
+
 example:
 
 ```php
@@ -71,6 +73,7 @@ class Foo
 <a name="rel_entity"></a>
 
 ## Relational entity here we map attribute to **Media**:
+
 ```php
 // src/Entity/Product.php
 
@@ -211,6 +214,7 @@ This is where the magic happen this attribute require 4 properties:
 **dimension**: the dimension of the image (used in the twig extension for the `<img>` `width` and `height` attr)
 
 **mimeTypes**: The file mimeType used to retrieve the convert file and if the configuration varaible is set to **true** retrieve also the original file, to put it inj a `<picture>` tag.
+
 ## Note:
 
 Consoles commands are also available to generate a new Entity class see [command wiki](https://github.com/onadrog/ImageConverterBundle/wiki/commands)
